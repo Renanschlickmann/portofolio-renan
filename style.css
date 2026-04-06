@@ -1,0 +1,146 @@
+/* RESET BÁSICO */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: #1a1a1a;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 2px solid #333;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #00bfff;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* CONTEÚDO */
+main {
+  flex: 3;
+}
+
+/* SIDEBAR */
+aside {
+  flex: 1;
+  background: #1f1f1f;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* ===== CARDS  ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* cores diferentes */
+.card:nth-child(1) {
+  background: #0271029f;
+}
+
+.card:nth-child(2) {
+  background: #3b1cd67e;
+}
+
+.card:nth-child(3) {
+  background: #ddfa00af;
+}
+
+/* efeito hover */
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* BLOG */
+.blog {
+  margin-top: 30px;
+}
+
+.post {
+  background: #1f1f1f;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+/* PERFIL */
+.perfil-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.perfil {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 220px;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.perfil:hover {
+  transform: scale(1.05);
+}
+
+.perfil img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.perfil button {
+  padding: 8px 15px;
+  border: none;
+  background: #007BFF;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.perfil button:hover {
+  background: #0056b3;
+}
+
+/* FOOTER */
+footer {
+  background: #1a1a1a;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
